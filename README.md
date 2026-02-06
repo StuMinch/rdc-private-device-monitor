@@ -2,8 +2,6 @@
 
 A comprehensive dashboard to monitor the status and usage statistics of your Sauce Labs Private Real Devices.
 
-![Dashboard](images/example.png)
-
 ## Features
 
 - **Real-time Status**: View current state of all private devices.
